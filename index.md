@@ -6,15 +6,38 @@ title: Home
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
 
-  .jp {
+    html, body { background: #0A0A0E !important; color: #EDEDF1 !important; }
+
+  header, .site-header, .navbar, .masthead, .site-nav {
+    background: rgba(10,10,14,.72) !important;
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255,255,255,.08) !important;
+    box-shadow: none !important;
+    position: sticky; top: 0; z-index: 50;
+  }
+  header a, .site-header a, .navbar a, .site-nav a {
+    font-family: 'Inter', system-ui, sans-serif !important;
+    font-size: .95rem !important; font-weight: 500 !important;
+    color: #9B9BA8 !important; text-decoration: none !important; transition: color .2s;
+  }
+  header a:hover, .site-header a:hover, .navbar a:hover, .site-nav a:hover { color: #fff !important; }
+  header a:first-child, .site-title, .navbar-brand {
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-size: 1.15rem !important; font-weight: 700 !important;
+    letter-spacing: -.02em; color: #fff !important;
+  }
+
+  footer, .site-footer { background: #0A0A0E !important; color: #9B9BA8 !important; border-top: 1px solid rgba(255,255,255,.08) !important; }
+
+   .jp {
     --accent: #E0393E; --accent2: #FF8A5B; --bg: #0A0A0E; --card: rgba(255,255,255,.035);
     --line: rgba(255,255,255,.09); --text: #EDEDF1; --muted: #9B9BA8;
     position: relative; left: 50%; transform: translateX(-50%);
     width: min(1240px, calc(100vw - 24px));
-    background: var(--bg); color: var(--text);
-    border-radius: 28px; overflow: hidden; isolation: isolate;
-    padding: clamp(28px, 5vw, 72px);
-    margin: 1rem 0 2.5rem;
+    background: transparent; color: var(--text);
+    overflow: hidden; isolation: isolate;
+    padding: clamp(20px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(40px, 6vw, 80px);
+    margin: 0;
     font-family: 'Inter', system-ui, sans-serif; line-height: 1.6;
   }
   .jp *, .jp *::before, .jp *::after { box-sizing: border-box; }
@@ -87,7 +110,7 @@ title: Home
   .jp-label::before { content: ""; display: inline-block; width: 22px; height: 2px; background: var(--accent); vertical-align: middle; margin-right: .7rem; }
   .jp-about p { font-size: clamp(1.05rem, 1.5vw, 1.2rem); line-height: 1.7; max-width: 68ch; margin-bottom: 1.1rem !important; color: #CFCFD6 !important; }
   .jp-about p strong { color: #fff; font-weight: 600; }
-  .jp-lead { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.4rem, 2.6vw, 2rem) !important; line-height: 1.3 !important; letter-spacing: -.02em; color: #fff !important; }
+  .jp-lead { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.2rem, 1.9vw, 1.5rem) !important; line-height: 1.45 !important; letter-spacing: -.015em; color: #fff !important; }
 
   /* ---------- cards ---------- */
   .jp-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
