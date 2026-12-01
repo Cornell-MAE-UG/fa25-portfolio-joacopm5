@@ -4,7 +4,8 @@ title: Joaquin Perez
 ---
 
 <style>
-  .jp { --accent: #B31B1B; --line: rgba(127,127,127,.22); --muted: rgba(127,127,127,.95); max-width: 860px; margin: 0 auto; }
+    .jp { --accent: #B31B1B; --line: rgba(127,127,127,.22); --muted: rgba(127,127,127,.95);
+        width: min(1200px, 94vw); position: relative; left: 50%; transform: translateX(-50%); margin: 0; }
   .jp * { box-sizing: border-box; }
 
   /* hero */
