@@ -4,7 +4,7 @@ title: "Torque Wrench Design & FEM Analysis"
 math: true
 description: "MAE 3270 - Mechanics of Engineering Materials"
 technologies: "---"
-image: "/assets/images/brslogo.png"
+image: "/assets/images/wrench.png"
 fontsize: 11pt
 geometry: margin=1in
 papersize: letter

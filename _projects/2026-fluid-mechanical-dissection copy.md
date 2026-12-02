@@ -4,7 +4,7 @@ title: "Fluid Mechanical Dissection - Placeholder"
 math: true
 description: "MAE 3230 - Fluid Mechanics"
 technologies: "---"
-image: "/assets/images/brslogo.png"
+image: "/assets/images/trimmer.jpg"
 fontsize: 11pt
 geometry: margin=1in
 papersize: letter
