@@ -12,7 +12,7 @@ imagealt: "Top-down diagram of the vehicle in the lane"
 
 # Abstract
 
-Our group studied corrective lane assist in a car traveling at a constant forward speed. The system takes two inputs: the car's lateral position in the lane and a disturbance from an uneven road. We modeled how the system decides when to apply corrective steering to pull. We also studied how the system decides how much to pull and when to stop pulling so it returns to the middle of the lane. We compared an open-loop system, a PD controller, and a threshold-activated PD controller. Our outputs are wheel angle and distance to the edge of the lane.
+Our group studied corrective lane assist in a car traveling at a constant forward speed. The system takes two inputs: the car’s lateral position in the lane and a disturbance from an uneven road. We modeled how the system decides when to apply corrective steering to pull the car back toward the center of the lane. We also studied how the system decides how much to pull and when to stop pulling so it returns to the middle of the lane. We compared an open-loop system, a PD controller, and a threshold-activated PD controller. Our outputs are wheel angle and distance to the edge of the lane.
 
 My part was the ODE derivation and modeling the system with no controller input. My partner Hayden Bergschneider did the Simulink modeling and the system with controller input.
 
