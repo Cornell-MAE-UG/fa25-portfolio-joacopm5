@@ -21,18 +21,22 @@ header-includes:
  - '\makeatother'
 ---
 
-# Work-in-Progress
+# FMD Video
 
-For our Fluid Mechanical Dissection, my team and I are taking apart a grass trimmer (string trimmer). We'll take it down to its individual components and look at the fluid mechanics behind how it works.
+<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%; margin:1em 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/FpWZRgsAMmM" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
 
-## Team
+# Additional Video
 
-*To be added.*
+<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%; margin:1em 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/_yzMNhmpTUE" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
 
-## Disassembly & Findings
+# My Role vs. Team
 
-*In progress, will be updated as we go.*
+<!-- what YOU did vs. what you did with teammates. don't imply you did parts you didn't -->
 
-## Video
+# Project Overview and What I Learned
 
-*Coming soon.*
+<!-- what the project was about + what you learned, written so the video works as evidence you're a skilled engineer -->
