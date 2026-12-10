@@ -257,16 +257,16 @@ end
 
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
 
-I'd consider the cost of labor, along with how the wrench looks to consumers. It should be ergonomic, easy to use and accurate. On the production side, it needs to be easy to machine and build at a large scale, and the design should be easy to iterate on for future redesigns.
+A torque wrench is only useful if the people that use it can trust it, which means that safety and accuracy are very important. Beyond that, I think the wrench should be ergonomic and easy to use. This means that it should have an ergonomic grip, the reading should be clear, and it should stand out in terms of aesthetics. The material cost was probably the smallest part of the design. Since our titanium machines at only 22 sfm, labor and machine time would probably cost more than the raw material. A design for the public should be easy to machine and easy to reproduce and iterate on at a large scale.
 
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
 
-I'd need to know the material cost, how machinable the material is and what the machining process looks like. I'd also need to understand how production could scale for a large company, get input from users and know the competition on the market.
+The project we worked on focused on sizing the wrench, not pricing it. We would need real material quotes at very large volumes and a better understanding of how to machine titanium. We would also need knowledge on the process that would make the part, like what tools to use and how to use them. We'd also have to learn how production works within the company. On the market side, it would be helpful to get input from consumers and engineers on what they want from a torque wrench and a clear picture of the market competition. A design can pass FEM but fail if it ends up losing money.
 
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
 
-I'd learn from more senior people, both at school and at whatever company I work for. Books are also a very important part of learning.
+I'd go to people with more experience. Professors, upperclassmen and staff at Cornell, as well as senior engineers at companies, have solved these problems before and can give their unique input, like why a certain part cracks or what's a good tolerance. I'd back that up with books, since handbooks explain why something works, not just the steps you need to take. Learning with this method is how I'd build real experience and competence.
 
 **4. Why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 
-Engineering is built on new discoveries, so the field will look fundamentally different over any 20-year span. To keep producing efficient, high-quality and, most importantly, safe work, engineers have to keep up with new discoveries and put them into practice.
+Since engineering is built on new discoveries, the field will look different every set span of years. The methods, software and materials I'll use in 5 years will be different from those I'll use in 30 years. Even in this project, the hand calcs and the FEM disagreed by around 4x on the baseline stress, and understanding why that happened took more than just a simple formula. So, keeping up with new discoveries and using them is what lets an engineer produce high quality, efficient, and safe work. I plan to implement learning as part of my job and not something that stops when I graduate from Cornell.
