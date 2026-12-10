@@ -257,16 +257,16 @@ end
 
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
 
-If this were mass produced, I'd look at the cost of machining and manufacturing in bulk, how to cut down on material waste, and how to keep the alloy quality consistent across production batches. I'd also think about how comfortable the handle is, how accurate the torque reading is, and whether the drive stays safe under repeated loading.
+I'd consider the cost of labor, along with how the wrench looks to consumers. It should be ergonomic, easy to use and accurate. On the production side, it needs to be easy to machine and build at a large scale, and the design should be easy to iterate on for future redesigns.
 
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
 
-I'd need a better understanding of the manufacturing process and how to produce the design in bulk without losing quality. I'd also need to learn more about machining titanium, calibration, tolerances and fatigue testing.
+I'd need to know the material cost, how machinable the material is and what the machining process looks like. I'd also need to understand how production could scale for a large company, get input from users and know the competition on the market.
 
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
 
-I'd spend time in the machine shop, either at Cornell or at a job after graduation, and learn from experienced machinists. I'd contact material suppliers about alloy quality and bulk availability, and I'd put prototypes in front of potential customers to see what they'd change before going into production.
+I'd learn from more senior people, both at school and at whatever company I work for. Books are also a very important part of learning.
 
 **4. Why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 
-New materials, technologies and processes are constantly coming into industry. During my internship in summer 2026, I saw how quickly AI was being brought into the HVAC market and how hard it could be to keep up. I tried to work with the people leading the office on that technology and to take on projects that pushed me to learn. I plan to keep doing that throughout my career.
+Engineering is built on new discoveries, so the field will look fundamentally different over any 20-year span. To keep producing efficient, high-quality and, most importantly, safe work, engineers have to keep up with new discoveries and put them into practice.
