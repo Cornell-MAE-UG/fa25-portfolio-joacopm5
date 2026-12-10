@@ -35,7 +35,7 @@ I worked on this with Hayden Bergschneider. I handled the analytical side: the h
 
 ### Hand Calculation
 
-The baseline is an M42 steel wrench with a 16 in moment arm, a 0.45 in bending width ($h$), a 0.50 in thickness ($b$) and $E = 32$ Msi. I modeled it as a uniform, linear-elastic cantilever beam under small deflections, fixed at the drive and loaded at the handle end. At the rated torque:
+The baseline is an M42 steel wrench with a 16 in moment arm, a 0.45 in bending width ($h$), a 0.50 in thickness ($b$) and $E = 32$ Msi. We modeled it as a uniform, linear-elastic cantilever beam under small deflections, fixed at the drive and loaded at the handle end. At the rated torque:
 
 $$
 P = \frac{T}{L} = \frac{600\ \text{in-lbf}}{16\ \text{in}} = 37.5\ \text{lbf}
@@ -78,7 +78,7 @@ They differ by a lot. The FEM peak is about 4× the hand calc. Beam theory treat
 
 They're much closer, within about 11% once both are at the same load. Deflection depends on the stiffness of the whole beam rather than one local peak, so the corner effects that blow up the stress barely affect it. What's left mostly comes from differences between the real geometry and boundary conditions and the idealized uniform beam.
 
-# My Design
+# Our Design
 
 ## Results
 
@@ -95,17 +95,17 @@ They're much closer, within about 11% once both are at the same load. Deflection
 
 The narrower handle makes the wrench more flexible, which drives up the deflection. The wider head and a tapered transition avoid sudden changes in cross-section near the drive, and fillets smooth out the sharp edges that caused the stress peaks in the baseline.
 
-To size the handle, I first found the allowable stress as the lowest of the three limits, using an assumed 0.04 in edge crack:
+To size the handle, we first found the allowable stress as the lowest of the three limits, using an assumed 0.04 in edge crack:
 
 $$
 \sigma_{allow} = \min\left(\frac{\sigma_y}{X_o},\ \frac{K_{IC}}{X_K \cdot 1.12\sqrt{\pi a}},\ \frac{\sigma_{f}}{X_S}\right) = \min(80.0,\ 86.0,\ 51.6) = 51.6\ \text{ksi}
 $$
 
-Then I aimed for 1.2 in of deflection to leave margin over the 1 in requirement. That gave a maximum bending width of $h \le 2\sigma_{allow}L^2 / (3E\delta)$. I chose $h = 0.35$ in and sized the thickness from the stress limit, $b \ge 6M/(\sigma_{allow}h^2)$, rounded up to 0.60 in.
+Then we aimed for 1.2 in of deflection to leave margin over the 1 in requirement. That gave a maximum bending width of $h \le 2\sigma_{allow}L^2 / (3E\delta)$. We chose $h = 0.35$ in and sized the thickness from the stress limit, $b \ge 6M/(\sigma_{allow}h^2)$, rounded up to 0.60 in.
 
 ### Material
 
-I used Ansys Granta to screen the metals. The key metric is allowable stress divided by Young's modulus, because a material that can take more elastic strain lets the wrench deflect more without failing.
+We used Ansys Granta to screen the metals. The key metric is allowable stress divided by Young's modulus, because a material that can take more elastic strain lets the wrench deflect more without failing.
 
 ![Granta screening chart: yield strength / Young's modulus vs. price]({{ "/assets/images/wrench-granta-chart.png" | relative_url }}){: style="max-width:100%; width:700px; height:auto; display:block; margin:1em auto;"}
 
@@ -171,7 +171,7 @@ The titanium wrench costs more in raw material than the baseline estimate (\$6.2
 
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
 
-A torque wrench is only useful if the people that use it can trust it, which means that safety and accuracy are very important. Beyond that, I think the wrench should be ergonomic and easy to use. This means that it should have an ergonomic grip, the reading should be clear, and it should stand out in terms of aesthetics. The material cost was probably the smallest part of the design. Since our titanium machines at only 22 sfm, labor and machine time would probably cost more than the raw material. A design for the public should be easy to machine and easy to reproduce and iterate on at a large scale.
+A torque wrench is only useful if the people that use it can trust it, which means that safety and accuracy are very important. Beyond that, we think the wrench should be ergonomic and easy to use. This means that it should have an ergonomic grip, the reading should be clear, and it should stand out in terms of aesthetics. The material cost was probably the smallest part of the design. Since our titanium machines at only 22 sfm, labor and machine time would probably cost more than the raw material. A design for the public should be easy to machine and easy to reproduce and iterate on at a large scale.
 
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
 
@@ -179,8 +179,8 @@ The project we worked on focused on sizing the wrench, not pricing it. We would 
 
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?**
 
-I'd go to people with more experience. Professors, upperclassmen and staff at Cornell, as well as senior engineers at companies, have solved these problems before and can give their unique input, like why a certain part cracks or what's a good tolerance. I'd back that up with books, since handbooks explain why something works, not just the steps you need to take. Learning with this method is how I'd build real experience and competence.
+We'd go to people with more experience. Professors, upperclassmen and staff at Cornell, as well as senior engineers at companies, have solved these problems before and can give their unique input, like why a certain part cracks or what's a good tolerance. We'd back that up with books, since handbooks explain why something works, not just the steps you need to take. Learning with this method is how we'd build real experience and competence.
 
 **4. Why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 
-Since engineering is built on new discoveries, the field will look different every set span of years. The methods, software and materials I'll use in 5 years will be different from those I'll use in 30 years. Even in this project, the hand calcs and the FEM disagreed by around 4x on the baseline stress, and understanding why that happened took more than just a simple formula. So, keeping up with new discoveries and using them is what lets an engineer produce high quality, efficient, and safe work. I plan to implement learning as part of my job and not something that stops when I graduate from Cornell.
+Since engineering is built on new discoveries, the field will look different every set span of years. The methods, software and materials we'll use in 5 years will be different from those we'll use in 30 years. Even in this project, the hand calcs and the FEM disagreed by around 4x on the baseline stress, and understanding why that happened took more than just a simple formula. So, keeping up with new discoveries and using them is what lets an engineer produce high quality, efficient, and safe work. We plan to implement learning as part of our jobs and not something that stops when we graduate from Cornell.
