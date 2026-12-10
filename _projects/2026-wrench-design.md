@@ -27,7 +27,7 @@ The goal was to design a non-ratcheting, 3/8 in drive torque wrench rated for 60
 
 # My Role vs. Team
 
-I worked on this with Hayden Bergschneider. I handled the analytical side: I wrote the MATLAB script that checks the baseline, works out the allowable stress from the yield, crack-growth and fatigue limits, and sizes the handle cross-section to hit the deflection target. I also ran the safety factor, weight and cost numbers. Hayden turned those dimensions into the Autodesk Fusion model and ran the ANSYS FEM on both the baseline and our design.
+I worked on this with Hayden Bergschneider. I handled the analytical side: the hand calculations that check the baseline, work out the allowable stress from the yield, crack-growth and fatigue limits, and size the handle cross-section to hit the deflection target, along with the safety factor, weight and cost numbers. Hayden turned those dimensions into the Autodesk Fusion model and ran the ANSYS FEM on both the baseline and our design.
 
 # The Baseline Design
 
