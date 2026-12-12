@@ -74,7 +74,7 @@ Yes, they differ. The FEM peak is roughly four times the hand calculation. This 
 
 **2. How do the FEM and hand calculated displacements compare? If they differ, why?**
 
-They are closer. They are around 11% of each other at the same load. Deflection depends on the stiffness of the entire beam, not just one peak, so the corner effects barely affect the displacement. The rest of the differences can be attributed to geometry and boundary conditions, since it is no longer an ideal beam.
+They are closer. Deflection depends on the stiffness of the entire beam, not just one peak, so the corner effects barely affect the displacement. The rest of the differences can be attributed to geometry and boundary conditions, since it is no longer an ideal beam.
 
 # Our Design
 
@@ -149,7 +149,7 @@ Maximum principal stress: peak tensile stress of 54.66 ksi.
 | Fracture safety factor | 3.51 | 3.15 | ≥ 2.00 |
 | Fatigue safety factor | 1.58 | 1.45 | ≥ 1.50 |
 
-The design meets all requirements with a comfortable margin. For fatigue, the hand calculation meets the target at 1.58, but the FEM falls around 0.05 short. We think that this is mostly due to the meshing of the model.
+The design meets all but one of the requirements with a comfortable margin. For fatigue, the hand calculation meets the target at 1.58, but the FEM falls around 0.05 short. We think that this is mostly due to the meshing of the model.
 
 ### Weight, Cost & Material Considerations
 
