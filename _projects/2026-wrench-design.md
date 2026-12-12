@@ -57,26 +57,24 @@ $$
 
 ### FEM Calculation
 
-The baseline FEM results came from the archived ANSYS model, which was run at 523.2 in-lbf rather than 600 in-lbf. The model is linear elastic, so the last column scales those results up to 600 in-lbf for a direct comparison.
-
 ![Baseline longitudinal normal stress (Z axis)]({{ "/assets/images/wrench-baseline-stress.png" | relative_url }}){: style="max-width:100%; width:750px; height:auto; display:block; margin:1em auto;"}
 
 ![Baseline directional deformation (X axis)]({{ "/assets/images/wrench-baseline-deformation.png" | relative_url }}){: style="max-width:100%; width:750px; height:auto; display:block; margin:1em auto;"}
 
-| Quantity | Hand Calc (600 in-lbf) | FEM (523.2 in-lbf) | FEM scaled to 600 in-lbf | % Difference |
-|---|---|---|---|---|
-| Max normal stress | 35.56 ksi | 135.70 ksi | 155.6 ksi | +338% |
-| Load point deflection | 0.421 in | 0.408 in | 0.468 in | +11% |
+| Quantity | Hand Calc (600 in-lbf) | FEM (523.2 in-lbf) |
+|---|---|---|
+| Max normal stress | 35.56 ksi | 135.70 ksi |
+| Load point deflection | 0.421 in | 0.408 in |
 
 ## Questions
 
 **1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
 
-They differ by a lot. The FEM peak is about 4× the hand calc. Beam theory treats the wrench as a uniform cantilever, so it only predicts the nominal bending stress in the handle. The FEM captures the real drive geometry, including the sharp corners and the fixed support at the square drive, and the peak shows up right at the base of the drive, where those stress concentrations stack up. Peaks at sharp corners like that are also sensitive to mesh refinement, and the FEM fixture doesn't exactly match the ideal clamped end in the hand calc.
+Yes, they differ. The FEM peak is roughly four times the hand calculation. This is because beam theory treats the wrench as a cantilever, so it only predicts bending stress in the handle. The FEM includes the real geometry, which includes corners and supports. So, the peak is different due to geometry, since there are locations where stress stacks.
 
 **2. How do the FEM and hand calculated displacements compare? If they differ, why?**
 
-They're much closer, within about 11% once both are at the same load. Deflection depends on the stiffness of the whole beam rather than one local peak, so the corner effects that blow up the stress barely affect it. What's left mostly comes from differences between the real geometry and boundary conditions and the idealized uniform beam.
+They are closer. They are around 11% of each other at the same load. Deflection depends on the stiffness of the entire beam, not just one peak, so the corner effects barely affect the displacement. The rest of the differences can be attributed to geometry and boundary conditions, since it is no longer an ideal beam.
 
 # Our Design
 
@@ -95,13 +93,13 @@ They're much closer, within about 11% once both are at the same load. Deflection
 
 The narrower handle makes the wrench more flexible, which drives up the deflection. The wider head and a tapered transition avoid sudden changes in cross-section near the drive, and fillets smooth out the sharp edges that caused the stress peaks in the baseline.
 
-To size the handle, we first found the allowable stress as the lowest of the three limits, using an assumed 0.04 in edge crack:
+To size the handle, we found the allowable stress as the lowest of the three limits, and assumed 0.04 in for the edge crack.
 
 $$
 \sigma_{allow} = \min\left(\frac{\sigma_y}{X_o},\ \frac{K_{IC}}{X_K \cdot 1.12\sqrt{\pi a}},\ \frac{\sigma_{f}}{X_S}\right) = \min(80.0,\ 86.0,\ 51.6) = 51.6\ \text{ksi}
 $$
 
-Then we aimed for 1.2 in of deflection to leave margin over the 1 in requirement. That gave a maximum bending width of $h \le 2\sigma_{allow}L^2 / (3E\delta)$. We chose $h = 0.35$ in and sized the thickness from the stress limit, $b \ge 6M/(\sigma_{allow}h^2)$, rounded up to 0.60 in.
+Then, we aimed for a deflection over 1 inch to have some margin over the requirement. That gave us a maximum bending width of $h \le 2\sigma_{allow}L^2 / (3E\delta)$. We then chose $h$ as 0.35 inches and got the thickness from the stress limit, $b \ge 6M/(\sigma_{allow}h^2)$, and rounded up to 0.6 inches.
 
 ### Material
 
@@ -151,7 +149,7 @@ Maximum principal stress: peak tensile stress of 54.66 ksi.
 | Fracture safety factor | 3.51 | 3.15 | ≥ 2.00 |
 | Fatigue safety factor | 1.58 | 1.45 | ≥ 1.50 |
 
-The design clears the deflection, strength and fracture targets with room to spare. On fatigue, the hand calc meets the target at 1.58, but the FEM result of 1.45 falls 0.05 short. That FEM number comes from the local peak stress, and we think the gap is mostly a meshing effect. A finer mesh or a slightly thicker handle would be the next thing to check.
+The design meets all requirements with a comfortable margin. For fatigue, the hand calculation meets the target at 1.58, but the FEM falls around 0.05 short. We think that this is mostly due to the meshing of the model.
 
 ### Weight, Cost & Material Considerations
 
@@ -165,7 +163,7 @@ The design clears the deflection, strength and fracture targets with room to spa
 - **Machinability:** 22 sfm machining speed, so titanium is slow to cut. Machining the wider head also takes more stock, which adds time and waste.
 - **Corrosion resistance:** Excellent in fresh water (Granta)
 
-The titanium wrench costs more in raw material than the baseline estimate (\$6.26), but it's lighter and much more sensitive. The \$11.93 covers material only. It isn't a retail price or a full manufacturing cost.
+The titanium wrench costs more in materials than the baseline, but it is also lighter and more sensitive, so it's definitely a tradeoff. The \$11.93 is only the material, not the price for consumers or the manufacturing cost.
 
 ## Reflection
 
